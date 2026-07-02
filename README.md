@@ -112,13 +112,14 @@ Decision Context does not require a specific toolchain. These projects can be us
   <https://github.com/gcake119/workspace-catalog>
 
 - Spectra：spec-driven change proposals, tasks, and archive workflow  
-  URL to be added when public.
+  <https://spectra.5xcamp.us/>  
+  <https://github.com/kaochenlong/spectra-app>
 
-- LoreForge：workspace-first knowledge capture and review-gated publishing  
-  URL to be added when public.
+- Superpowers：agent workflow skills for planning, TDD, debugging, and review  
+  <https://github.com/obra/superpowers>
 
-- codebase-memory：code structure lookup and architecture graph memory  
-  URL to be added when public.
+- codebase-memory-mcp：code structure lookup and architecture graph memory  
+  <https://github.com/DeusData/codebase-memory-mcp>
 
 ## 授權 / License
 
