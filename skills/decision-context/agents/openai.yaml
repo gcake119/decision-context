@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Context"
+  short_description: "Maintain ADR decisions for AI coding work."
+  default_prompt: "Use $decision-context to check whether this work needs ADR context, a ledger update, an ADR update, or evidence backfill."
